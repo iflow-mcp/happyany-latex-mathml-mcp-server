@@ -1,18 +1,1 @@
-{
-  "name": "latex-mathml-mcp-server",
-  "version": "1.0.0",
-  "description": "latex-mathml-mcp-server",
-  "main": "index.js",
-  "scripts": {
-    "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^latest",
-    "mathjax-node": "^latest"
-  },
-  "engines": {
-    "node": ">=14.0.0"
-  },
-  "license": "MIT"
-}
+{"name": "@iflow-mcp/happyany-latex-mathml-mcp-server", "version": "1.0.0", "description": "latex-mathml-mcp-server", "main": "index.js", "bin": {"iflow-mcp_happyany-latex-mathml-mcp-server": "index.js"}, "scripts": {"start": "node index.js", "test": "echo \"Error: no test specified\" && exit 1"}, "dependencies": {"@modelcontextprotocol/sdk": "^1.0.4", "mathjax-node": "^2.1.1", "zod": "^3.23.8"}, "engines": {"node": ">=14.0.0"}, "license": "MIT"}
